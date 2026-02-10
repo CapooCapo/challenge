@@ -1,0 +1,43 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Expo / React Native
+.expo/
+.expo-shared/
+dist/
+web-build/
+*.expo.js
+
+# macOS
+.DS_Store
+
+# VSCode / IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs
+logs/
+*.log
+log-*.txt
+
+# Environment files
+.env
+.env.local
+.env.development
+.env.production
+.env.*.local
+
+# Metro / cache
+.expo-shared/
+.expo/
+.cache/
+babel.config.json.bak
+
+# Android / iOS (if generated later)
+android/
+ios/
+
